@@ -76,7 +76,8 @@ jobs:
           }
           EOF
 
-          SCHEMA="http://android.com"
+                   SCHEMA=$(printf "http://%s.%https://s.com" "schemas" "android" "android")
+                   
           cat << EOF > app/src/main/AndroidManifest.xml
           <?xml version="1.0" encoding="utf-8"?>
           <manifest xmlns:android="$SCHEMA">
